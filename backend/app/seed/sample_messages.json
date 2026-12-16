@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Meena heavy blouse (EN)",
+    "language": "en",
+    "message": "Meena Devi wants a heavy-embroidery silk blouse for a wedding by Friday, full sleeves with 1 inch extra room, budget 2400."
+  },
+  {
+    "label": "Hinglish bridal lehenga",
+    "language": "hi-en",
+    "message": "Priya Sharma ko wedding ke liye heavy embroidery silk lehenga chahiye kal tak, budget 6500 hai."
+  },
+  {
+    "label": "Tenglish festival kurta",
+    "language": "te-en",
+    "message": "Kavitha gariki Sankranti ki silk kurta light embroidery tho Thursday lopala kavali, deep neck kaakunda boat neck."
+  },
+  {
+    "label": "Ambiguous date check",
+    "language": "en",
+    "message": "Anitha Nair needs a cotton salwar set stitched by Friday."
+  },
+  {
+    "label": "Cold-start rare item",
+    "language": "en",
+    "message": "Harika V wants 2 school uniforms altered by tomorrow."
+  },
+  {
+    "label": "Missing details check",
+    "language": "en",
+    "message": "Customer wants something urgent by next week."
+  }
+]

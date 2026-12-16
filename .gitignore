@@ -1,0 +1,32 @@
+# Environments & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+npm-debug.log*
+.DS_Store
+
+# Local DB / Docker data
+*.db
+*.sqlite
+pgdata/
+hindsight-data/
+frontend/tsconfig.tsbuildinfo
+
+# Local agent workspace config
+.agents/
+project-skills.json

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --vaada-bg: #faf7f2;
+  --vaada-surface: #ffffff;
+  --vaada-ink: #1f1a17;
+  --vaada-muted: #6c6057;
+  --vaada-saffron: #b85d19;
+  --vaada-teal: #0f6e62;
+  --vaada-border: #e8dfd3;
+}
+
+body {
+  background-color: var(--vaada-bg);
+  color: var(--vaada-ink);
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+}

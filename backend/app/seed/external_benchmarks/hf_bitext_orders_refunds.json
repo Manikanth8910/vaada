@@ -1,0 +1,177 @@
+[
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2000,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "can you help me correct my delivery address?"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2001,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i have troubles editing my delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2002,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I want to modify my delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2003,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "where do I correct my address?"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2004,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I want to know about correcting the address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2005,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "want support modifying the delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2006,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "tell me about a delivery address change"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2007,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I would like to modify my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2008,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i need assistance changing the delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2009,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I have an issue trying to correct my delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2010,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "my shipping address changed, can I update it?"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2011,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i have problems editing my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2012,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i want support trying to change my delivery address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2013,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I need help trying to change my shipping address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2014,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i have an error trying to correct my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2015,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "there are problems trying to modify the shipping address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2016,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I want support trying to change my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2017,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i submitted an wrong address i need help to edit it"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2018,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "support coprrecting the address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2019,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "there is an error trying to change my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2020,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "help trying to modify the damn address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2021,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "i have issues trying to modify my shipping address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2022,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I chose a wrong shipping address, help me editing it"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2023,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "I need help correcting my address"
+  },
+  {
+    "source_dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "row_idx": 2024,
+    "category": "SHIPPING",
+    "intent": "change_shipping_address",
+    "instruction": "can you give me information about editing my address?"
+  }
+]

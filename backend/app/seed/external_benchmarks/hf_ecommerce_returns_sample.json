@@ -1,0 +1,252 @@
+[
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 1,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Pickup and Shipping",
+    "issue_sub_category": "Reasons for being asked to ship the item",
+    "product_category": "Electronics",
+    "product_sub_category": "Computer Monitor",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 2,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Replacement and Return Process",
+    "issue_sub_category": "Inability to click the 'Cancel' button",
+    "product_category": "Appliances",
+    "product_sub_category": "Juicer/Mixer/Grinder",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 4,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Delivery not attempted again",
+    "product_category": "Electronics",
+    "product_sub_category": "Bp Monitor",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 6,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Cash on Delivery (CoD) Refunds",
+    "issue_sub_category": "Refund timelines for Cash on Delivery  returns",
+    "product_category": "Appliances",
+    "product_sub_category": "Water Purifier",
+    "customer_sentiment": "frustrated"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 7,
+    "issue_area": "Shopping",
+    "issue_category": "Product Availability and Status",
+    "issue_sub_category": "Ordering 'Out of Stock' or 'Temporarily Unavailable' products",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Shoes",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 8,
+    "issue_area": "Order",
+    "issue_category": "Product Installation",
+    "issue_sub_category": "Installation after delivery",
+    "product_category": "Electronics",
+    "product_sub_category": "DSLR Camera",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 10,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Order Cancellation",
+    "issue_sub_category": "Time taken to cancel an order",
+    "product_category": "Electronics",
+    "product_sub_category": "Smart Watch",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 12,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Delivery not attempted again",
+    "product_category": "Appliances",
+    "product_sub_category": "Air Conditioner",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 13,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Return and Exchange",
+    "issue_sub_category": "Returning or exchanging an item",
+    "product_category": "Appliances",
+    "product_sub_category": "Food Processor",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 14,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Replacement and Return Process",
+    "issue_sub_category": "Time frame for receiving a replacement",
+    "product_category": "Appliances",
+    "product_sub_category": "Oven Toaster Grills (OTG)",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 15,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Delayed delivery",
+    "product_category": "Appliances",
+    "product_sub_category": "Refrigerator",
+    "customer_sentiment": "frustrated"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 17,
+    "issue_area": "Order",
+    "issue_category": "Invoice and Payment",
+    "issue_sub_category": "Billing Discrepancies/Overcharging",
+    "product_category": "Appliances",
+    "product_sub_category": "Juicer/Mixer/Grinder",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 18,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Return and Exchange",
+    "issue_sub_category": "Modes of refund available after cancellation",
+    "product_category": "Appliances",
+    "product_sub_category": "Sandwich Maker",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 20,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Package not delivered",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Shorts",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 23,
+    "issue_area": "Order",
+    "issue_category": "Miscellaneous",
+    "issue_sub_category": "Estimated delivery time",
+    "product_category": "Appliances",
+    "product_sub_category": "Coffee Maker",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 24,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Return and Exchange",
+    "issue_sub_category": "Returning a wrong item",
+    "product_category": "Appliances",
+    "product_sub_category": "Ceiling Fan",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 27,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Package not delivered",
+    "product_category": "Appliances",
+    "product_sub_category": "Air Conditioner",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 28,
+    "issue_area": "Shipping",
+    "issue_category": "Availability of Faster Delivery Options",
+    "issue_sub_category": "Inability to get some items shipped to a location",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Baby Food",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 29,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Pickup and Shipping",
+    "issue_sub_category": "Changing the address for item pick-up",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Pram/Stroller",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 30,
+    "issue_area": "Order",
+    "issue_category": "Order Delivery Issues",
+    "issue_sub_category": "Inability to track the order",
+    "product_category": "Electronics",
+    "product_sub_category": "Power Bank",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 33,
+    "issue_area": "Order",
+    "issue_category": "Returns and Refunds",
+    "issue_sub_category": "Service center denial of repair request",
+    "product_category": "Appliances",
+    "product_sub_category": "Sandwich Maker",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 35,
+    "issue_area": "Order",
+    "issue_category": "Returns and Refunds",
+    "issue_sub_category": "Service center denial of repair request",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Sunglas",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 36,
+    "issue_area": "Order",
+    "issue_category": "Miscellaneous",
+    "issue_sub_category": "Estimated delivery time",
+    "product_category": "Appliances",
+    "product_sub_category": "Vacuum Cleaner",
+    "customer_sentiment": "negative"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 37,
+    "issue_area": "Cancellations and returns",
+    "issue_category": "Return and Exchange",
+    "issue_sub_category": "Returning or exchanging an item",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Diaper",
+    "customer_sentiment": "neutral"
+  },
+  {
+    "source_dataset": "rjac/e-commerce-customer-support-qa",
+    "row_idx": 40,
+    "issue_area": "Order",
+    "issue_category": "Miscellaneous",
+    "issue_sub_category": "Estimated delivery time",
+    "product_category": "Men/Women/Kids",
+    "product_sub_category": "Backpack",
+    "customer_sentiment": "negative"
+  }
+]
